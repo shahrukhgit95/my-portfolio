@@ -39,7 +39,8 @@ export const Partnership = () => {
                     </div>
                     <ul className="enter d6 mt-8 grid gap-3 text-cream/90 sm:grid-cols-2">
                         <li className="rounded-2xl border border-white/10 px-4 py-3">Picsly is past 1 million downloads. From May through October 2026 it had 871K active users and 795K new users. iThemes is past 50 thousand.</li>
-                        <li className="rounded-2xl border border-white/10 px-4 py-3">KaloriesAI and the iOS to-do app are in App Store review.</li>
+                        <li className="rounded-2xl border border-white/10 px-4 py-3">KaloriesAI is live on the App Store; the Android build is in Google Play review.</li>
+                        <li className="rounded-2xl border border-white/10 px-4 py-3">Taskiyo, the iOS to-do app, is in App Store review.</li>
                         <li className="rounded-2xl border border-white/10 px-4 py-3">Wondelo Password Manager is live on the App Store.</li>
                         <li className="rounded-2xl border border-white/10 px-4 py-3">Picsly for iOS is live on the App Store after a week in review.</li>
                     </ul>

@@ -25,7 +25,7 @@ export const Home = () => {
                             I build consumer mobile apps and I am looking for a partner that can fund and scale them, either through a revenue-share partnership or by acquiring selected apps.
                         </p>
                         <p className="enter d4 mt-4 max-w-xl leading-relaxed text-muted">
-                            Four Android apps and four iOS apps are live or in review. Picsly is now live on both Android and iOS. Utilities, productivity, health, and creative.
+                            Five Android apps and four iOS apps are live or in review. Picsly and KaloriesAI are on the App Store; KaloriesAI for Android is in Google Play review. Utilities, productivity, health, and creative.
                         </p>
                         <div className="enter d5 mt-8 flex flex-wrap gap-3">
                             <a href="#apps" className="rounded-full bg-gold px-6 py-3 font-medium text-ink transition duration-300 hover:-translate-y-0.5 hover:bg-cream hover:shadow-[0_12px_30px_-12px_rgba(228,177,90,0.8)]">
@@ -37,7 +37,7 @@ export const Home = () => {
                         </div>
                         <dl className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-4">
                             {[
-                                ["4", "Android apps"],
+                                ["5", "Android apps"],
                                 ["4", "iOS apps"],
                                 ["1M+", "Picsly downloads"],
                                 ["Live", "Picsly on iOS"],
